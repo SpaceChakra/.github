@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="spacechakra-banner.gif" alt="SpaceChakra — indie games, source code, and creative work in a neon arcade world" width="100%">
+  <img src="spacechakra-banner.gif" alt="SpaceChakra — arcade games, music, and audio tools in a neon arcade world" width="100%">
 </div>
 
 # SpaceChakra
@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3CF0FF&center=true&vCenter=true&width=680&lines=Play+the+games;Tune+a+charango;Build+a+character+in+3D" alt="Play the games. Tune a charango. Build a character in 3D." />
 </p>
 
-**Indie games, instruments, and tools you can open in the browser.** Arcade combat, music, and experiments with sound, made so there is always a place to play.
+**Arcade games, music, and audio tools you can open in the browser.** Arcade combat, music, and experiments with sound, made so there is always a place to play.
 
 ### Play the games
 
@@ -62,4 +62,4 @@ More experiments are in the [SpaceChakra arcade](https://spacechakra.com) and on
 
 ### Around the web
 
-[Arcade](https://spacechakra.com) · [YouTube](https://www.youtube.com/@spacechakra) · [itch.io](https://spacechakra.itch.io) · [Patreon](https://patreon.com/spacechakra) · [Contact](mailto:salvsantiago@gmail.com)
+[Arcade](https://spacechakra.com) · [YouTube](https://www.youtube.com/@spacechakra) · [itch.io](https://spacechakra.itch.io) · [Contact](mailto:salvsantiago@gmail.com)
